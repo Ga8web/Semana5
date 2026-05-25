@@ -1,0 +1,3 @@
+En la ruta 1 (http://localhost:3000) me dice servidor activo.
+En la ruta 2 (http://localhost:3000/saludo) me dice hola comunidad.
+En la ruta 3 (http://localhost:3000/mensaje/juan) me dice hola Juan.
