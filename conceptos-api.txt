@@ -1,0 +1,1 @@
+8. Esta ruta ayuda a la comunidad a que cuando envíes una información con tus datos, el servidor la registre. También sirve para enviar lo que se le pregunte o necesite, y que el sistema responda confirmando que la información fue recibida.
